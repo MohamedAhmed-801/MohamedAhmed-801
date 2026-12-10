@@ -57,16 +57,19 @@ Windows, Windows Server, Linux, Microsoft SQL Server, TCP/IP and LAN troubleshoo
 ## GitHub at a glance
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohamedAhmed-801&theme=tokyonight" alt="GitHub stats" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=MohamedAhmed-801&theme=tokyonight&hide_border=true" alt="Commit streak" />
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohamedAhmed-801&theme=tokyonight" alt="GitHub stats" />
+  <img height="195" src="https://streak-stats.demolab.com?user=MohamedAhmed-801&theme=tokyonight&hide_border=true" alt="Commit streak" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MohamedAhmed-801&theme=tokyonight" alt="Top languages" />
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MohamedAhmed-801&theme=tokyonight" alt="Top languages" />
 </p>
 
 ## Contributions
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MohamedAhmed-801/MohamedAhmed-801/output/snake.svg" alt="Contribution snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohamedAhmed-801/MohamedAhmed-801/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/MohamedAhmed-801/MohamedAhmed-801/output/snake.svg" alt="Contribution snake animation" />
+  </picture>
 </p>
