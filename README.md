@@ -1,8 +1,26 @@
+<p align="center">
+  <img src="./hero.svg" alt="Mohamed Ahmed Fathy - Technical Support Engineer" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./divider.svg" alt="" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/MohamedAhmed-801">
+    <img src="https://img.shields.io/badge/GitHub-MohamedAhmed--801-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/mohamedahmedfathy">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mohamedahmedfathy.801@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
 # Mohamed Ahmed Fathy
 
 Technical Support Engineer at Ofoq Solutions, Cairo. B.Sc. in Artificial Intelligence at the Egyptian Chinese University, expected 2027. Working toward infrastructure and cloud engineering roles.
-
-<!-- Optional: add a banner image at assets/banner.png (about 1280x320) and put it here. -->
 
 ## What I work on
 
@@ -35,3 +53,20 @@ Windows, Windows Server, Linux, Microsoft SQL Server, TCP/IP and LAN troubleshoo
 
 - LinkedIn: [mohamedahmedfathy](https://www.linkedin.com/in/mohamedahmedfathy)
 - Email: mohamedahmedfathy.801@gmail.com
+
+## GitHub at a glance
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MohamedAhmed-801&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedAhmed-801&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=en" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MohamedAhmed-801&theme=tokyonight&hide_border=true" alt="Commit streak" />
+</p>
+
+## Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MohamedAhmed-801/MohamedAhmed-801/output/snake.svg" alt="Contribution snake animation" />
+</p>
