@@ -18,8 +18,6 @@
   </a>
 </p>
 
-# Mohamed Ahmed Fathy
-
 Technical Support Engineer at Ofoq Solutions, Cairo. B.Sc. in Artificial Intelligence at the Egyptian Chinese University, expected 2027. Working toward infrastructure and cloud engineering roles.
 
 ## What I work on
