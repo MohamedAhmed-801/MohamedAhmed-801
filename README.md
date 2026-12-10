@@ -57,12 +57,12 @@ Windows, Windows Server, Linux, Microsoft SQL Server, TCP/IP and LAN troubleshoo
 ## GitHub at a glance
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MohamedAhmed-801&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedAhmed-801&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=en" alt="Top languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohamedAhmed-801&theme=tokyonight" alt="GitHub stats" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=MohamedAhmed-801&theme=tokyonight&hide_border=true" alt="Commit streak" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MohamedAhmed-801&theme=tokyonight&hide_border=true" alt="Commit streak" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MohamedAhmed-801&theme=tokyonight" alt="Top languages" />
 </p>
 
 ## Contributions
